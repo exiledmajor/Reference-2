@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "package": "com.chromeware.mixin.compat",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["PointBlankGunMixin", "PointBlankDamageMixin", "TaczGunMixin", "TaczShooterMixin", "TaczBulletMixin", "SuperbGunMixin", "SuperbShotMixin", "ScorchedGunMixin", "ScorchedBeamMixin", "ScorchedReloadMixin", "ScorchedSpreadMixin", "SuperbLaunchAccessor", "CannonShotMixin", "CrayfishGunMixin", "CrayfishReloadMixin", "CrayfishSpreadMixin", "GunsmithingGunMixin", "GunsmithingProjectileAccessor", "ArtificeGunMixin"],
+  "client": ["client.PointBlankRecoilMixin", "client.PointBlankGunRecoilMixin", "client.PointBlankInputMixin", "client.TaczRecoilMixin", "client.TaczShootMixin", "client.SuperbRecoilMixin", "client.SuperbFireMixin", "client.ScorchedRecoilMixin", "client.CameraRecoilMixin", "client.ArtificeHandMixin", "client.ScorchedHandMixin", "client.ScorchedArmMixin"],
+  "injectors": {"defaultRequire": 0}
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_nugget",
+    "minecraft:gold_nugget",
+    "create:brass_nugget",
+    "create:copper_nugget",
+    "create:zinc_nugget",
+    "create:experience_nugget",
+    "minecraft:wind_charge",
+    "#minecraft:arrows",
+    {
+      "id": "createbigcannons:machine_gun_round",
+      "required": false
+    },
+    {
+      "id": "cgs:rocket_small",
+      "required": false
+    }
+  ]
+}

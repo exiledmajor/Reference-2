@@ -1,0 +1,312 @@
+{
+  "quickhack_short_circuit": {
+    "damage_fraction": {
+      "default": 0.1,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction of max health"
+    },
+    "ram": {
+      "default": 10,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_overheat": {
+    "duration_seconds": {
+      "default": 5.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 9,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 2.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_contagion": {
+    "duration_seconds": {
+      "default": 8.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 12,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 2.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_synapse_burnout": {
+    "damage": {
+      "default": 15.0,
+      "max": 1000,
+      "min": 0,
+      "unit": "value"
+    },
+    "ram": {
+      "default": 16,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_reboot_optics": {
+    "duration_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 7,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_weapon_glitch": {
+    "duration_seconds": {
+      "default": 14.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 6,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_cripple_movement": {
+    "duration_seconds": {
+      "default": 12.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 6,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_cyberware_malfunction": {
+    "duration_seconds": {
+      "default": 10.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 4,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_bait": {
+    "duration_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 4,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_request_backup": {
+    "duration_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 6,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 2.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_memory_wipe": {
+    "duration_seconds": {
+      "default": 5.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 10,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_system_collapse": {
+    "ram": {
+      "default": 28,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_cyberpsychosis": {
+    "duration_seconds": {
+      "default": 20.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 22,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_detonate_grenade": {
+    "ram": {
+      "default": 24,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_suicide": {
+    "ram": {
+      "default": 24,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_blackwall_gateway": {
+    "ram": {
+      "default": 12,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_remote_activation": {
+    "ram": {
+      "default": 2,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  }
+}
