@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:note_block",
+    "minecraft:bell",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:crafter",
+    "minecraft:tnt",
+    "minecraft:copper_bulb",
+    "minecraft:exposed_copper_bulb",
+    "minecraft:weathered_copper_bulb",
+    "minecraft:oxidized_copper_bulb",
+    "minecraft:waxed_copper_bulb",
+    "minecraft:waxed_exposed_copper_bulb",
+    "minecraft:waxed_weathered_copper_bulb",
+    "minecraft:waxed_oxidized_copper_bulb",
+    {
+      "id": "create:pulse_repeater",
+      "required": false
+    },
+    {
+      "id": "create:pulse_extender",
+      "required": false
+    },
+    {
+      "id": "create:redstone_requester",
+      "required": false
+    }
+  ]
+}

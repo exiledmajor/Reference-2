@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "superbwarfare:grenade_40mm",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:rpg_rocket_standard",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:rpg_rocket_tbg",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:mortar_shell",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:mortar_shell_wp",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:mortar_shell_smoke",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:potion_mortar_shell",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_shell_ap",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_shell_he",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_shell_gs",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_shell_aa",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_anti_air_missile",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_anti_ground_missile",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_rocket_ap",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_rocket_he",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_rocket_cm",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:small_aerial_bomb",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:drop_mortar_shell",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:he_shell",
+      "required": false
+    }
+  ]
+}

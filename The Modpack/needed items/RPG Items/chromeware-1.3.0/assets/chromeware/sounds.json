@@ -1,0 +1,57 @@
+{
+  "holocall_ring": {
+    "sounds": [
+      {
+        "name": "chromeware:holocall_ring",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.chromeware.holocall_ring"
+  },
+  "sandy_on": {
+    "subtitle": "subtitles.chromeware.sandy_on",
+    "sounds": [
+      {
+        "name": "chromeware:sandy_on",
+        "preload": true
+      }
+    ]
+  },
+  "sandy_off": {
+    "subtitle": "subtitles.chromeware.sandy_off",
+    "sounds": [
+      {
+        "name": "chromeware:sandy_off",
+        "preload": true
+      }
+    ]
+  },
+  "psychosis_glitch": {
+    "subtitle": "subtitles.chromeware.psychosis_glitch",
+    "sounds": [
+      {
+        "name": "chromeware:psychosis/glitch_1"
+      },
+      {
+        "name": "chromeware:psychosis/glitch_2"
+      }
+    ]
+  },
+  "psychosis_heartbeat": {
+    "subtitle": "subtitles.chromeware.psychosis_heartbeat",
+    "sounds": [
+      {
+        "name": "chromeware:psychosis/heartbeat_1"
+      },
+      {
+        "name": "chromeware:psychosis/heartbeat_2"
+      }
+    ]
+  },
+  "ping": {
+    "subtitle": "subtitles.chromeware.ping",
+    "sounds": [
+      "chromeware:netrunning/ping"
+    ]
+  }
+}

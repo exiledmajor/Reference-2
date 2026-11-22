@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "create:lectern_controller",
+    {
+      "id": "securitycraft:security_camera",
+      "required": false
+    },
+    {
+      "id": "vista:viewfinder",
+      "required": false
+    },
+    {
+      "id": "simulated:linked_typewriter",
+      "required": false
+    },
+    {
+      "id": "simulated:steering_wheel",
+      "required": false
+    },
+    {
+      "id": "simulated:throttle_lever",
+      "required": false
+    }
+  ]
+}

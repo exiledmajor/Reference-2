@@ -1,0 +1,74 @@
+{
+  "circulatory_system": {
+    "sockets": {
+      "default": 3,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "frontal_cortex": {
+    "sockets": {
+      "default": 3,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "skeleton": {
+    "sockets": {
+      "default": 3,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "nervous_system": {
+    "sockets": {
+      "default": 3,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "integumentary_system": {
+    "sockets": {
+      "default": 3,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "legs": {
+    "sockets": {
+      "default": 1,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "hands": {
+    "sockets": {
+      "default": 2,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "face": {
+    "sockets": {
+      "default": 2,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  },
+  "operating_system": {
+    "sockets": {
+      "default": 1,
+      "max": 2147483647,
+      "min": 1,
+      "unit": "integer"
+    }
+  }
+}

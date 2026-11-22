@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: RPG Attribute System
+Specification-Vendor: Meher
+Specification-Version: 5.1.3
+Implementation-Title: neoforge
+Implementation-Version: 5.1.3
+Implementation-Vendor: Meher
+Built-On-Minecraft: 26.3
+RAS-Source-Commit: 27b999a2364b7063642d07407dbef9608f65ec68
+

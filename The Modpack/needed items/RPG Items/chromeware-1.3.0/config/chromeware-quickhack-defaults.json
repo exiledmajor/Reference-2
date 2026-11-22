@@ -1,0 +1,548 @@
+{
+  "quickhack_short_circuit": {
+    "control_extension_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "damage_fraction": {
+      "default": 0.1,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction of max health"
+    },
+    "disable_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 10,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_overheat": {
+    "armor_reduction": {
+      "default": 0.4,
+      "max": 1,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "duration_seconds": {
+      "default": 5.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 9,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 2.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_contagion": {
+    "damage_bonus_per_target": {
+      "default": 0.15,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "duration_seconds": {
+      "default": 8.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 12,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "spread_count": {
+      "default": 4,
+      "max": 64,
+      "min": 0,
+      "unit": "integer"
+    },
+    "spread_range": {
+      "default": 8.0,
+      "max": 64,
+      "min": 0,
+      "unit": "blocks"
+    },
+    "upload_seconds": {
+      "default": 2.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_synapse_burnout": {
+    "damage": {
+      "default": 15.0,
+      "max": 1000,
+      "min": 0,
+      "unit": "value"
+    },
+    "damage_bonus_max": {
+      "default": 4.0,
+      "max": 100,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "damage_bonus_per_ram": {
+      "default": 0.1,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "kill_discount_ram": {
+      "default": 2,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "kill_discount_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "overclock_damage_multiplier": {
+      "default": 2.0,
+      "max": 100,
+      "min": 0,
+      "unit": "multiplier"
+    },
+    "ram": {
+      "default": 16,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_reboot_optics": {
+    "duration_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "kill_ram": {
+      "default": 3.0,
+      "max": 1000,
+      "min": 0,
+      "unit": "value"
+    },
+    "ram": {
+      "default": 7,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_weapon_glitch": {
+    "duration_seconds": {
+      "default": 14.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "explosion_power": {
+      "default": 1.0,
+      "max": 100,
+      "min": 0,
+      "unit": "value"
+    },
+    "ram": {
+      "default": 6,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_cripple_movement": {
+    "duration_seconds": {
+      "default": 12.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "kill_heal_fraction": {
+      "default": 0.05,
+      "max": 1,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "kill_ram": {
+      "default": 2.0,
+      "max": 1000,
+      "min": 0,
+      "unit": "value"
+    },
+    "melee_damage_bonus": {
+      "default": 0.15,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "ram": {
+      "default": 6,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_cyberware_malfunction": {
+    "burn_damage_fraction": {
+      "default": 0.02,
+      "max": 1,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "burn_stacks": {
+      "default": 3,
+      "max": 64,
+      "min": 1,
+      "unit": "integer"
+    },
+    "duration_seconds": {
+      "default": 10.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "explode_stacks": {
+      "default": 8,
+      "max": 64,
+      "min": 1,
+      "unit": "integer"
+    },
+    "explosion_power": {
+      "default": 4.0,
+      "max": 100,
+      "min": 0,
+      "unit": "value"
+    },
+    "permanent_stacks_others": {
+      "default": 2,
+      "max": 64,
+      "min": 1,
+      "unit": "integer"
+    },
+    "permanent_stacks_players": {
+      "default": 2,
+      "max": 64,
+      "min": 1,
+      "unit": "integer"
+    },
+    "ram": {
+      "default": 4,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_bait": {
+    "duration_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 4,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.3,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_request_backup": {
+    "baited_calls": {
+      "default": 5,
+      "max": 64,
+      "min": 1,
+      "unit": "integer"
+    },
+    "duration_seconds": {
+      "default": 15.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 6,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "range": {
+      "default": 30.0,
+      "max": 128,
+      "min": 0,
+      "unit": "blocks"
+    },
+    "upload_seconds": {
+      "default": 2.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_memory_wipe": {
+    "duration_seconds": {
+      "default": 5.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 10,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_system_collapse": {
+    "ram": {
+      "default": 28,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_cyberpsychosis": {
+    "damage_bonus_per_hack": {
+      "default": 0.4,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "damage_per_second": {
+      "default": 0.0,
+      "max": 1000,
+      "min": 0,
+      "unit": "value"
+    },
+    "duration_bonus_per_hack": {
+      "default": 0.4,
+      "max": 10,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "duration_seconds": {
+      "default": 20.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 22,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "victim_range": {
+      "default": 16.0,
+      "max": 128,
+      "min": 0,
+      "unit": "blocks"
+    }
+  },
+  "quickhack_detonate_grenade": {
+    "discount_ram": {
+      "default": 15,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "discount_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "ram": {
+      "default": 24,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_suicide": {
+    "discount_ram": {
+      "default": 10,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "discount_seconds": {
+      "default": 30.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    },
+    "heal_fraction": {
+      "default": 0.2,
+      "max": 1,
+      "min": 0,
+      "unit": "fraction"
+    },
+    "ram": {
+      "default": 24,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_blackwall_gateway": {
+    "ram": {
+      "default": 12,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "spread_cost_per_hop": {
+      "default": 2,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "spread_count": {
+      "default": 3,
+      "max": 64,
+      "min": 0,
+      "unit": "integer"
+    },
+    "spread_range": {
+      "default": 20.0,
+      "max": 128,
+      "min": 0,
+      "unit": "blocks"
+    },
+    "spread_upload_fraction": {
+      "default": 0.5,
+      "max": 10,
+      "min": 0.01,
+      "unit": "fraction"
+    },
+    "upload_seconds": {
+      "default": 3.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_remote_activation": {
+    "ram": {
+      "default": 2,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 0.5,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  },
+  "quickhack_take_control": {
+    "ram": {
+      "default": 4,
+      "max": 1000,
+      "min": 0,
+      "unit": "integer"
+    },
+    "upload_seconds": {
+      "default": 1.0,
+      "max": 3600,
+      "min": 0.05,
+      "unit": "seconds"
+    }
+  }
+}

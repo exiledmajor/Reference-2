@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "superbwarfare:javelin_missile",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:large_shell_he",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:large_shell_ap",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:large_shell_cm",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:large_shell_wp",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:large_anti_ground_missile",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:medium_aerial_bomb",
+      "required": false
+    },
+    {
+      "id": "superbwarfare:large_aerial_bomb",
+      "required": false
+    }
+  ]
+}

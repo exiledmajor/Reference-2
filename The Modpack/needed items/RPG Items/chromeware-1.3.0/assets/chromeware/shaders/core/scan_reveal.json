@@ -1,0 +1,10 @@
+{
+  "vertex": "chromeware:scan_reveal",
+  "fragment": "chromeware:scan_reveal",
+  "samplers": [{"name": "Sampler0"}, {"name": "Sampler1"}, {"name": "Sampler2"}, {"name": "Sampler3"}],
+  "uniforms": [
+    {"name": "ScreenSize", "type": "float", "count": 2, "values": [1, 1]},
+    {"name": "GameTime", "type": "float", "count": 1, "values": [0]},
+    {"name": "DepthRange", "type": "float", "count": 2, "values": [0.05, 1024]}
+  ]
+}

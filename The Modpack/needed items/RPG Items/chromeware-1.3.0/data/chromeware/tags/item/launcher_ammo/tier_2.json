@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:fire_charge",
+    {
+      "id": "createbigcannons:ap_autocannon_round",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:flak_autocannon_round",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:autocannon_cartridge",
+      "required": false
+    }
+  ]
+}
